@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eisenhower Matrix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: ['class', '[data-theme="dark"]'],
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: [
+                '-apple-system',
+                'BlinkMacSystemFont',
+                'SF Pro Display',
+                'Segoe UI',
+                'Helvetica Neue',
+                'Arial',
+                'sans-serif',
+              ],
+            },
+            colors: {
+              q1: {
+                bg: 'var(--color-q1-bg)',
+                text: 'var(--color-q1-text)',
+              },
+              q2: {
+                bg: 'var(--color-q2-bg)',
+                text: 'var(--color-q2-text)',
+              },
+              q3: {
+                bg: 'var(--color-q3-bg)',
+                text: 'var(--color-q3-text)',
+              },
+              q4: {
+                bg: 'var(--color-q4-bg)',
+                text: 'var(--color-q4-text)',
+              },
+            },
+            transitionTimingFunction: {
+              'apple-ease': 'cubic-bezier(0.19, 1, 0.22, 1)',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        /* Light Mode Colors */
+        --color-q1-bg: #8B1E3F;
+        --color-q1-text: #FFFFFF;
+        
+        --color-q2-bg: #1F7A8C;
+        --color-q2-text: #FFFFFF;
+        
+        --color-q3-bg: #CFAF5A;
+        --color-q3-text: #2C2C2C;
+        
+        --color-q4-bg: #3A3A3A;
+        --color-q4-text: #E5E5E5;
+
+        --bg-app: #F5F5F7;
+      }
+
+      [data-theme='dark'] {
+        /* Dark Mode Colors */
+        --color-q1-bg: #6B1530;
+        --color-q1-text: #FFE5EC;
+        
+        --color-q2-bg: #174956;
+        --color-q2-text: #E0F4F7;
+        
+        --color-q3-bg: #9A8544;
+        --color-q3-text: #1a1a1a; /* Adjusted for better contrast on gold */
+        
+        --color-q4-bg: #2A2A2A;
+        --color-q4-text: #F0F0F0;
+
+        --bg-app: #000000;
+      }
+
+      body {
+        background-color: var(--bg-app);
+        transition: background-color 0.3s ease;
+      }
+
+      /* Custom Scrollbar for nicer look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(156, 163, 175, 0.5);
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(156, 163, 175, 0.8);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "html2canvas": "https://esm.sh/html2canvas@^1.4.1",
+    "exceljs": "https://esm.sh/exceljs@^4.4.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "clsx": "https://esm.sh/clsx@^2.1.1",
+    "framer-motion": "https://esm.sh/framer-motion@^12.34.0",
+    "zustand/": "https://esm.sh/zustand@^5.0.11/",
+    "zustand": "https://esm.sh/zustand@^5.0.11"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
